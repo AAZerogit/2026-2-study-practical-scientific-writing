@@ -1,0 +1,39 @@
+\documentclass[a1,portrait]{a0poster}
+\usepackage{type1cm,type1ec}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{multicol,graphicx,tikz}
+\pagestyle{empty}
+\columnsep=90pt
+\begin{document}
+\noindent\begin{minipage}{.8\textwidth}
+{\VeryHuge\bfseries\color{teal} Максимум функции $xe^{-x}$\par}
+\bigskip
+{\huge Зеро Антон, РУДН}
+\end{minipage}%
+\begin{minipage}{.19\textwidth}
+\includegraphics[width=.94\linewidth]{logo_rudn.png}
+\end{minipage}
+\vspace{2cm}\hrule
+\huge
+\begin{multicols}{2}
+\section*{Задача}
+Где на отрезке $[0,4]$ произведение возрастающего множителя $x$ и убывающего $e^{-x}$ принимает наибольшее значение?
+\section*{Производная}
+По правилу произведения
+\[f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x).\]
+\columnbreak
+\section*{Знак производной}
+Экспонента положительна. Знак производной совпадает со знаком $1-x$.
+\section*{Два участка}
+На $[0,1]$ функция возрастает, а на $[1,4]$ убывает. В точке $x=1$ производная равна нулю.
+\end{multicols}
+\vfill
+\begin{center}
+\resizebox{.94\linewidth}{!}{\input{plot.tex}}\par
+\bigskip Пунктир отмечает координаты вершины графика.
+\end{center}
+\vfill\hrule\bigskip
+{\Huge\color{teal}\bfseries Максимум достигается при $x=1$ и равен $1/e\approx 0{,}368$.}
+\end{document}
