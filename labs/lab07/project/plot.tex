@@ -1,0 +1,16 @@
+\begingroup
+\fontsize{11}{13}\selectfont
+\begin{tikzpicture}[x=2cm,y=11cm]
+\definecolor{up}{RGB}{0,104,108}
+\definecolor{down}{RGB}{62,70,158}
+\draw[->] (-.13,0)--(4.35,0) node[right] {$x$};
+\draw[->] (0,-.013)--(0,.465) node[above] {$y$};
+\draw[dashed,gray] (0,.367879) node[left] {$1/e$} -| (1,0);
+\foreach \i in {0,1,2,3,4} \draw (\i,0)--(\i,-.008) node[below] {$\i$};
+\draw[up,very thick,domain=0:1,samples=60] plot (\x,{\x*exp(-\x)});
+\draw[down,very thick,domain=1:4,samples=100] plot (\x,{\x*exp(-\x)});
+\fill[orange!80!red] (1,.367879) circle (2.5pt) node[above right,black] {$M(1,1/e)$};
+\node[up] at (.52,.123) {$f'>0$};
+\node[down] at (3,.255) {$f'<0$};
+\end{tikzpicture}
+\endgroup
