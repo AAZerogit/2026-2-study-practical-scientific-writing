@@ -1,3 +1,12 @@
+# [7.0.0](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/releases/tag/v7.0.0) (2026-12-22)
+
+
+### Features
+
+* **lab07:** add Beamer slides and scientific posters with TikZ graphics ([b88cdff](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/b88cdffe52bcc5efe79690271e0bbf45f93dcdbd))
+* **lab07:** describe LaTeX presentation and scientific poster design ([70d6f3b](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/70d6f3be0df569c1c35461728846af734c30f9cc))
+* **lab07:** present Beamer overlays and scientific poster layouts ([ff23a86](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/ff23a86fd05aa0e41e5b80ef1a40bfd59a178e11))
+
 # [6.0.0](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/releases/tag/v6.0.0) (2026-12-22)
 
 
