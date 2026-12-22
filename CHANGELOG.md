@@ -1,20 +1,29 @@
-# [5.0.0](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/compare/v4.0.0...v5.0.0) (2026-11-06)
+# [6.0.0](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/releases/tag/v6.0.0) (2026-12-22)
 
 
 ### Features
 
-* **lab05:** add table examples and practical exercises ([03eeda1](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/commits/03eeda148503ed2c0f1d57967c354c8c28e016d0))
-* **lab05:** describe table formatting and experimental results ([98b8cba](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/commits/98b8cbaa11857de89208e5b2abd769935e19e3cf))
-* **lab05:** present key techniques for LaTeX tables ([60d7072](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/commits/60d7072d4a2a0a189bb0d047f7b666e3123f4749))
+* **lab06:** add bibliography examples using natbib and biblatex ([f1aed99](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/f1aed99c14ea7d6d0d40b27263cd156049038952))
+* **lab06:** describe bibliography management and citation styles in LaTeX ([558e9ae](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/558e9ae54c52bf5f7f081fd094a575adebf95fb1))
+* **lab06:** present bibliography workflows with BibTeX and Biber ([b3b8834](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/b3b8834748acfb90407a17c36dbd8d8be80eb774))
 
-# [4.0.0](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/compare/v3.0.0...v4.0.0) (2026-10-23)
+# [5.0.0](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/releases/tag/v5.0.0) (2026-11-06)
 
 
 ### Features
 
-* **lab04:** add graphics examples and seven exercises ([04d8de4](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/commits/04d8de44f63135d5fe8da2b17fb1ec0b247a8490))
-* **lab04:** add presentation on graphics in LaTeX ([f249462](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/commits/f249462579c8d0fea5171b8a5739275732f4de2a))
-* **lab04:** add report on graphics and cross-references ([f332c87](https://gitverse.ru/2222/buzzeroanton/2026-2-study-practical-scientific-writing/commits/f332c87676585442e49ab1367a69fb987b69dc65))
+* **lab05:** add table examples and practical exercises ([03eeda1](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/03eeda148503ed2c0f1d57967c354c8c28e016d0))
+* **lab05:** describe table formatting and experimental results ([98b8cba](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/98b8cbaa11857de89208e5b2abd769935e19e3cf))
+* **lab05:** present key techniques for LaTeX tables ([60d7072](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/60d7072d4a2a0a189bb0d047f7b666e3123f4749))
+
+# [4.0.0](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/releases/tag/v4.0.0) (2026-10-23)
+
+
+### Features
+
+* **lab04:** add graphics examples and seven exercises ([04d8de4](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/04d8de44f63135d5fe8da2b17fb1ec0b247a8490))
+* **lab04:** add presentation on graphics in LaTeX ([f249462](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/f249462579c8d0fea5171b8a5739275732f4de2a))
+* **lab04:** add report on graphics and cross-references ([f332c87](https://gitverse.ru/buzzeroanton/2026-2-study-practical-scientific-writing/commit/f332c87676585442e49ab1367a69fb987b69dc65))
 
 # [3.0.0](https://github.com/AAZerogit/2026-2-study-practical-scientific-writing/compare/v2.0.0...v3.0.0) (2026-10-22)
 
