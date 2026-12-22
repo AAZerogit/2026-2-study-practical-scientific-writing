@@ -1,0 +1,27 @@
+\documentclass[24pt,a1paper,portrait]{tikzposter}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usetheme{Simple}
+\title{Максимум функции $xe^{-x}$}
+\author{Зеро Антон}
+\institute{РУДН}
+\begin{document}
+\maketitle
+\begin{columns}
+\column{.5}
+\block{Задача}{\huge Найти максимум функции $f(x)=xe^{-x}$ на отрезке $[0,4]$.}
+\column{.5}
+\block{Производная}{\huge По правилу произведения
+\[f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x).\]}
+\end{columns}
+\block{Рост и убывание}{\huge
+До точки $x=1$ производная положительна, после неё отрицательна.
+\begin{center}
+\resizebox{.94\linewidth}{!}{\input{plot.tex}}\par
+Пунктир показывает координаты точки максимума.
+\end{center}}
+\block{Результат}{\huge
+Рост сменяется убыванием при $x=1$. Наибольшее значение функции равно $1/e\approx 0{,}368$.\par\vspace{7cm}}
+\note[targetoffsetx=0cm,targetoffsety=-3cm,width=42cm]{\LARGE Экспонента положительна, поэтому достаточно проверить знак $1-x$.}
+\end{document}
